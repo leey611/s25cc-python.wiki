@@ -7,3 +7,4 @@ Welcome to the s25cc-python wiki!
 - Avery Crower - [Assignment 1](https://github.com/averycrower/s25cc-my-python-repo.git)
 - Lauren Leiker [assignment 1](https://github.com/leik818/creative-coding-repo)
 - Carla Budar - [Assignment 1](https://github.com/carbudar/Creative_Coding_Python) 
+- Ziye An - [Assignment 1](https://github.com/ZiyeAn/Creative_Coding_Python)
