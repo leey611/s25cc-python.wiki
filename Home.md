@@ -2,3 +2,4 @@ Welcome to the s25cc-python wiki!
 
 ## [Assignment 1](https://github.com/leey611/s25cc-python/blob/main/module00-intro/README.md#assignment)
 - Aadya Singh - [Assignment 1](https://github.com/aadya-26/CC_python_repo)
+- Aisha Kazembe - [Assignment 1](https://github.com/lethinix/cc-python)
