@@ -1,7 +1,7 @@
 Welcome to the s25cc-python wiki!
 
 ## [Assignment 2](https://github.com/leey611/s25cc-python/tree/main/week2-py5#assignment)
-- 
+- [name of your assignment](url)
 
 ## [Assignment 1](https://github.com/leey611/s25cc-python/blob/main/module00-intro/README.md#assignment)
 - Aadya Singh - [Assignment 1](https://github.com/aadya-26/CC_python_repo)
