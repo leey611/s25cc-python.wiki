@@ -5,7 +5,7 @@ Welcome to the s25cc-python wiki!
 - Jiazhen Luo - [Thonny_The Stars and The Stripes](https://github.com/JiazhenLuo/my_Python_repo/tree/main/Thonny_USAFlag)
 - David Marquez - [House or Dog - A Moment of "Bliss"](https://github.com/marquezd-new/CC-Assignment-Repo.git)
 - Mac Sanmiguel - [color-changing kirby](https://github.com/macizen/pyClassRepo/blob/main/Assignment2_kirby/readme.md)
-- lauren leiker [edward edward rucscha: *OOF*](https://github.com/leik818/creative-coding-repo)
+- lauren leiker - [edward edward rucscha: *OOF*](https://github.com/leik818/creative-coding-repo)
 
 ## [Assignment 1](https://github.com/leey611/s25cc-python/blob/main/module00-intro/README.md#assignment)
 - Aadya Singh - [Assignment 1](https://github.com/aadya-26/CC_python_repo)
