@@ -6,6 +6,7 @@ Welcome to the s25cc-python wiki!
 - David Marquez - [House or Dog - A Moment of "Bliss"](https://github.com/marquezd-new/CC-Assignment-Repo.git)
 - Mac Sanmiguel - [color-changing kirby](https://github.com/macizen/pyClassRepo/blob/main/Assignment2_kirby/readme.md)
 - lauren leiker - [edward rucscha: *OOF*](https://github.com/leik818/creative-coding-repo)
+- Carla Budar - [Mondrian Painting](https://github.com/carbudar/Creative_Coding_Python?tab=readme-ov-file#assignment-2-py5)
 
 ## [Assignment 1](https://github.com/leey611/s25cc-python/blob/main/module00-intro/README.md#assignment)
 - Aadya Singh - [Assignment 1](https://github.com/aadya-26/CC_python_repo)
