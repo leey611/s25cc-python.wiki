@@ -16,3 +16,4 @@ Welcome to the s25cc-python wiki!
 - Rei Gundy - [Assignment 1](https://github.com/Reigundy/CREATIVEPYTHON_GUNDY/blob/main/README.md)
 - David Marquez - [Assignment 1](https://github.com/leey611/s25cc-python/wiki/David-Marquez-Assignment-Week-1)
 - Jiazhen Luo - [Assignment 1](https://github.com/JiazhenLuo/my_Python_repo)
+- Mac Sanmiguel - [Assignment 1](https://github.com/macizen/pyWk1Repo)
