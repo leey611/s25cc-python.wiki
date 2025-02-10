@@ -1,6 +1,7 @@
 Welcome to the s25cc-python wiki!
 
 ## [Assignment 2](https://github.com/leey611/s25cc-python/tree/main/week2-py5#assignment)
+- Aadya Singh - [Squares and Circles Pattern](https://github.com/aadya-26/CC_python_repo/tree/main/Assignment_2)
 - Avery Crower - [Mondrian-Inspired Generative Art](https://github.com/averycrower/s25cc-my-python-repo/blob/50c3dd7f1b0890375fdad4eeabdd8a1feba07d8e/READMEwk2.md)
 - Natalie Temple - [Mark Rothko Recreation - Assignment 2](https://github.com/tempn320/creative_coding_repo/blob/15647751123f1f66153019bb76358a2004ea4aa5/READMEwk2.md)
 - Jiazhen Luo - [Thonny_The Stars and The Stripes](https://github.com/JiazhenLuo/my_Python_repo/tree/main/Thonny_USAFlag)
