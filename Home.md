@@ -13,6 +13,7 @@ Welcome to the s25cc-python wiki!
 - Aisha Kazembe - [anenomes](https://github.com/lethinix/cc-python/blob/main/assignment2-2.md)
 - John Mascali - [Random](https://github.com/Mascj670/Creative-Coding-Python/tree/main)
 - Ursula [Assignment 2] https://github.com/swang1666/Creative_Python/blob/main/Assingment-2.py
+- Rei [Assignment 2](https://github.com/Reigundy/CREATIVEPYTHON_GUNDY/blob/main/Creative%20Python%20Sketches/Assignment2.py)
 
 ## [Assignment 1](https://github.com/leey611/s25cc-python/blob/main/module00-intro/README.md#assignment)
 - Aadya Singh - [Assignment 1](https://github.com/aadya-26/CC_python_repo)
