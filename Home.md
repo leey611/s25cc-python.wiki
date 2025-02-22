@@ -1,7 +1,7 @@
 Welcome to the s25cc-python wiki!
 
 ## [Assignment 3](https://github.com/leey611/s25cc-python/tree/main/week3-scrollart#assignment)
-- your name - [name of your assignment](url)
+- Jiazhen Luo - [Emoji Wall](https://github.com/JiazhenLuo/my_Python_repo/tree/main/scrollart_emojiWall)
 - John-Luca Mascali - [GG Kid](https://github.com/Mascj670/Terminal-Art/tree/main)
 - Avery Crower - [Skulls, Hearts, & Ghosts](https://github.com/averycrower/CC_Assignment3.git)
 ## [Assignment 2](https://github.com/leey611/s25cc-python/tree/main/week2-py5#assignment)
