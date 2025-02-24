@@ -1,6 +1,7 @@
 Welcome to the s25cc-python wiki!
 
 ## [Assignment 3](https://github.com/leey611/s25cc-python/tree/main/week3-scrollart#assignment)
+- Aadya Singh - [Slashblank](https://github.com/aadya-26/CC_python_repo/tree/main/assignment_3)
 - Ziye - [Shooting Stars](https://github.com/ZiyeAn/Creative_Coding_Python?tab=readme-ov-file#week-4-scroll-art)
 - Jiazhen Luo - [Emoji Wall](https://github.com/JiazhenLuo/my_Python_repo/tree/main/scrollart_emojiWall)
 - John-Luca Mascali - [GG Kid](https://github.com/Mascj670/Terminal-Art/tree/main)
