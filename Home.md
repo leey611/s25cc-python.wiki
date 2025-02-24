@@ -6,6 +6,7 @@ Welcome to the s25cc-python wiki!
 - John-Luca Mascali - [GG Kid](https://github.com/Mascj670/Terminal-Art/tree/main)
 - Avery Crower - [Skulls, Hearts, & Ghosts](https://github.com/averycrower/CC_Assignment3.git)
 - Mac Sanmiguel - [personalized sine waves](https://github.com/macizen/pyClassRepo/blob/main/scroll_art/readme.md)
+- David Marquez - [Frosty Trail](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/README.md)
 ## [Assignment 2](https://github.com/leey611/s25cc-python/tree/main/week2-py5#assignment)
 - Aadya Singh - [Squares and Circles Pattern](https://github.com/aadya-26/CC_python_repo/tree/main/Assignment_2)
 - Avery Crower - [Mondrian-Inspired Generative Art](https://github.com/averycrower/s25cc-my-python-repo/blob/50c3dd7f1b0890375fdad4eeabdd8a1feba07d8e/READMEwk2.md)
