@@ -8,6 +8,7 @@ Welcome to the s25cc-python wiki!
 - Mac Sanmiguel - [personalized sine waves](https://github.com/macizen/pyClassRepo/blob/main/scroll_art/readme.md)
 - David Marquez - [Frosty Trail](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/README.md)
 - Carla Budar - [Fish In The Sky](https://github.com/carbudar/Creative_Coding_Python/blob/main/README.md#week-3)
+- lauren leiker -[Spiral Triangles](https://github.com/leik818/creative-coding-repo)
 
 ## [Assignment 2](https://github.com/leey611/s25cc-python/tree/main/week2-py5#assignment)
 - Aadya Singh - [Squares and Circles Pattern](https://github.com/aadya-26/CC_python_repo/tree/main/Assignment_2)
