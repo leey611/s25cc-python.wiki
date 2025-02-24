@@ -10,6 +10,7 @@ Welcome to the s25cc-python wiki!
 - Carla Budar - [Fish In The Sky](https://github.com/carbudar/Creative_Coding_Python/blob/main/README.md#week-3)
 - lauren leiker -[Spiral Triangles](https://github.com/leik818/creative-coding-repo)
 - natalie temple - [Proton Stream](https://github.com/tempn320/creative_coding_repo/blob/b8c4bcba276e5bc66d7f0c6d70a69bd7b7d85627/READMEwk3.md)
+- Aisha Kazembe - [sine wave](https://github.com/lethinix/cc-assignment3/blob/main/README.md)
 
 ## [Assignment 2](https://github.com/leey611/s25cc-python/tree/main/week2-py5#assignment)
 - Aadya Singh - [Squares and Circles Pattern](https://github.com/aadya-26/CC_python_repo/tree/main/Assignment_2)
