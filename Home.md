@@ -1,5 +1,8 @@
 Welcome to the s25cc-python wiki!
 
+## [Assignment 4](https://github.com/leey611/s25cc-python/tree/main/week5-turtle#assignment)
+- name - [name of your work](url)
+
 ## [Assignment 3](https://github.com/leey611/s25cc-python/tree/main/week3-scrollart#assignment)
 - Aadya Singh - [Slashblank](https://github.com/aadya-26/CC_python_repo/tree/main/assignment_3)
 - Ziye - [Shooting Stars](https://github.com/ZiyeAn/Creative_Coding_Python?tab=readme-ov-file#week-4-scroll-art)
