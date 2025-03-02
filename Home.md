@@ -6,6 +6,7 @@ Welcome to the s25cc-python wiki!
 - Avery Crower - [Starry Spiral](https://github.com/averycrower/Assignment-4.git)
 - Jiazhen Luo - [Plant Illustration](https://github.com/JiazhenLuo/my_Python_repo/tree/main/plantillustration)
 - mac sanmiguel - [morellet bleu rouge](https://github.com/macizen/pyClassRepo/blob/main/turtle/readme.md)
+- Carla Budar - [Circle Pattern](https://github.com/carbudar/Creative_Coding_Python/blob/main/README.md#week-4)
 
 ## [Assignment 3](https://github.com/leey611/s25cc-python/tree/main/week3-scrollart#assignment)
 - Aadya Singh - [Slashblank](https://github.com/aadya-26/CC_python_repo/tree/main/assignment_3)
