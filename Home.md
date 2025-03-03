@@ -10,6 +10,7 @@ Welcome to the s25cc-python wiki!
 - Carla Budar - [Circle Pattern](https://github.com/carbudar/Creative_Coding_Python/blob/main/README.md#week-4)
 - Ziye - [Frank Stella](https://github.com/ZiyeAn/Creative_Coding_Python/blob/main/README.md#week-5)
 - David Marquez - [Turtle Euler Curves](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/README.md)
+- lauren leiker - [recreating *untitled*, 1985](https://github.com/leik818/creative-coding-repo)
 
 ## [Assignment 3](https://github.com/leey611/s25cc-python/tree/main/week3-scrollart#assignment)
 - Aadya Singh - [Slashblank](https://github.com/aadya-26/CC_python_repo/tree/main/assignment_3)
