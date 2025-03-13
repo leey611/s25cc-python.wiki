@@ -1,6 +1,6 @@
 Welcome to the s25cc-python wiki!
-## [Assignment 5]
-- Jiazhen Luo - [https://github.com/JiazhenLuo/my_Python_repo/tree/main/myPythongame]
+## [Assignment 5]（https://github.com/leey611/s25cc-python/tree/main/week6-pygame）
+- Jiazhen Luo - [My Flappy Bird]（https://github.com/JiazhenLuo/my_Python_repo/tree/main/myPythongame）
 ## [Assignment 4](https://github.com/leey611/s25cc-python/tree/main/week5-turtle#assignment)
 - name - [name of your work](URL)
 - John-Luca Mascali - [Childhood](https://github.com/Mascj670/Turtle-Checkers)
