@@ -2,7 +2,7 @@ Welcome to the s25cc-python wiki!
 
 ## [Assignment 5](https://github.com/leey611/s25cc-python/tree/main/week6-pygame#assignment)
 - Jiazhen Luo - [My Flappy Bird](https://github.com/JiazhenLuo/my_Python_repo/tree/main/myPythongame)
-- Natalie Temple - [Space Game Update] (https://github.com/tempn320/creative_coding_repo/blob/42189cfdbcbd19d570cab05b1559d18bd3c85afa/READMEwk5.md)
+- Natalie Temple - [Space Game Update](https://github.com/tempn320/creative_coding_repo/blob/42189cfdbcbd19d570cab05b1559d18bd3c85afa/READMEwk5.md)
 
 ## [Assignment 4](https://github.com/leey611/s25cc-python/tree/main/week5-turtle#assignment)
 - name - [name of your work](URL)
