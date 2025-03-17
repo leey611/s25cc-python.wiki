@@ -5,6 +5,7 @@ Welcome to the s25cc-python wiki!
 - Natalie Temple - [Space Game Update](https://github.com/tempn320/creative_coding_repo/blob/42189cfdbcbd19d570cab05b1559d18bd3c85afa/READMEwk5.md)
 - Avery Crower [Pink Flappy Bird](https://github.com/averycrower/Assignment5repo.git)
 - mac sanmiguel [two player shooter game](https://github.com/macizen/pyClassRepo/tree/main/pygame)
+- lauren leiker [robot breakfast](https://github.com/leik818/creative-coding-repo/blob/main/README.md)
 
 ## [Assignment 4](https://github.com/leey611/s25cc-python/tree/main/week5-turtle#assignment)
 - name - [name of your work](URL)
