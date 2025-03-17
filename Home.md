@@ -6,6 +6,7 @@ Welcome to the s25cc-python wiki!
 - Avery Crower [Pink Flappy Bird](https://github.com/averycrower/Assignment5repo.git)
 - mac sanmiguel [two player shooter game](https://github.com/macizen/pyClassRepo/tree/main/pygame)
 - lauren leiker [robot breakfast](https://github.com/leik818/creative-coding-repo/blob/main/README.md)
+- Carla Budar - [Spaceship shooter game](https://github.com/carbudar/Creative_Coding_Python/blob/main/README.md#week-5)
 
 ## [Assignment 4](https://github.com/leey611/s25cc-python/tree/main/week5-turtle#assignment)
 - name - [name of your work](URL)
