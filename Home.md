@@ -9,6 +9,7 @@ Welcome to the s25cc-python wiki!
 - Carla Budar - [Spaceship shooter game](https://github.com/carbudar/Creative_Coding_Python/blob/main/README.md#week-5)
 - David Marquez - [Expanded Space Game](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/READMEwk5.md)
 - Ziye -[Kirby](https://github.com/ZiyeAn/Creative_Coding_Python?tab=readme-ov-file#week-6)
+- Aisha Kazembe [updated space ship game](https://github.com/lethinix/cc-python2.2/blob/main/pygame/readme.md)
 
 ## [Assignment 4](https://github.com/leey611/s25cc-python/tree/main/week5-turtle#assignment)
 - name - [name of your work](URL)
