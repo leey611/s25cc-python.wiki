@@ -22,6 +22,7 @@ Welcome to the s25cc-python wiki!
 - David Marquez - [Turtle Euler Curves](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/README.md)
 - lauren leiker - [recreating *untitled* (1985)](https://github.com/leik818/creative-coding-repo)
 - Aisha Kazembe [plaid](https://github.com/lethinix/cc-python2.2/blob/main/turtle/readme.md)
+- Rei [Assignment 4](https://github.com/Reigundy/CREATIVEPYTHON_GUNDY/blob/main/Creative%20Python%20Sketches/Assignement4.py)
 
 ## [Assignment 3](https://github.com/leey611/s25cc-python/tree/main/week3-scrollart#assignment)
 - Aadya Singh - [Slashblank](https://github.com/aadya-26/CC_python_repo/tree/main/assignment_3)
