@@ -5,6 +5,7 @@ Welcome to the s25cc-python wiki!
 - mac sanmiguel - [spotify data vis](https://github.com/macizen/pyClassRepo/tree/main/datavis)
 - Carla Budar - [NYC Squirrel Color](https://github.com/carbudar/Creative_Coding_Python/blob/main/README.md#week-7)
 - Natalie Temple - [Incarceration Rates Datavis](https://github.com/tempn320/creative_coding_repo/blob/9bdfdb29c042a495a4addb4f2a4929d1b1a498ee/READMEwk6.md)
+- Aisha Kazembe - [ozone concentrations 2024](https://github.com/lethinix/cc-python2.2/blob/main/data-vis/readme.md)
 
 ## [Assignment 5](https://github.com/leey611/s25cc-python/tree/main/week6-pygame#assignment)
 - Jiazhen Luo - [My Flappy Bird](https://github.com/JiazhenLuo/my_Python_repo/tree/main/myPythongame)
