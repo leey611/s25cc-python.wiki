@@ -10,6 +10,8 @@ Welcome to the s25cc-python wiki!
 - Avery Crower - [NYC Leading Cause of Death](https://github.com/averycrower/Assignment-6)
 - lauren leiker - [affordable housing production](https://github.com/leik818/creative-coding-repo)
 - Rei [Assignment 6](https://github.com/Reigundy/CREATIVEPYTHON_GUNDY/blob/main/mydatavis/main.py)
+- Jiazhen Luo [My Movie Poster Wall](https://github.com/JiazhenLuo/my_Python_repo/tree/main/myMovieList)
+
 
 ## [Assignment 5](https://github.com/leey611/s25cc-python/tree/main/week6-pygame#assignment)
 - John-Luca Mascali - [Basic Snake Game](https://github.com/Mascj670/Snake-Game/tree/main)
