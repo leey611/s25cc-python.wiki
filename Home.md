@@ -1,7 +1,7 @@
 Welcome to the s25cc-python wiki!
 
 ## [Assignment 6](https://github.com/leey611/s25cc-python/tree/main/week8-datavis#assignment)
-- John-Luca Mascali - [Fine Wine}(https://github.com/Mascj670/Fine-Wine/tree/main)
+- John-Luca Mascali - [Fine Wine](https://github.com/Mascj670/Fine-Wine/tree/main)
 - David Marquez - [Pokemon Comparisons](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/READMEwk8.md)
 - mac sanmiguel - [spotify data vis](https://github.com/macizen/pyClassRepo/tree/main/datavis)
 - Carla Budar - [NYC Squirrel Color](https://github.com/carbudar/Creative_Coding_Python/blob/main/README.md#week-7)
