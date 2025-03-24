@@ -1,7 +1,7 @@
 Welcome to the s25cc-python wiki!
 
 ## [Assignment 6](https://github.com/leey611/s25cc-python/tree/main/week8-datavis#assignment)
-- name - [name of your work](URL)
+- David Marquez - [Pokemon Comparisons](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/READMEwk8.md)
 
 ## [Assignment 5](https://github.com/leey611/s25cc-python/tree/main/week6-pygame#assignment)
 - Jiazhen Luo - [My Flappy Bird](https://github.com/JiazhenLuo/my_Python_repo/tree/main/myPythongame)
