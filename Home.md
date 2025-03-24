@@ -7,6 +7,7 @@ Welcome to the s25cc-python wiki!
 - Natalie Temple - [Incarceration Rates Datavis](https://github.com/tempn320/creative_coding_repo/blob/9bdfdb29c042a495a4addb4f2a4929d1b1a498ee/READMEwk6.md)
 - Aisha Kazembe - [ozone concentrations 2024](https://github.com/lethinix/cc-python2.2/blob/main/data-vis/readme.md)
 - Avery Crower - [NYC Leading Cause of Death](https://github.com/averycrower/Assignment-6)
+- lauren leiker - [affordable housing production](https://github.com/leik818/creative-coding-repo)
 
 ## [Assignment 5](https://github.com/leey611/s25cc-python/tree/main/week6-pygame#assignment)
 - John-Luca Mascali - [Basic Snake Game](https://github.com/Mascj670/Snake-Game/tree/main)
