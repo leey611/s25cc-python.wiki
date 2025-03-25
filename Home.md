@@ -38,6 +38,7 @@ Welcome to the s25cc-python wiki!
 - lauren leiker - [recreating *untitled* (1985)](https://github.com/leik818/creative-coding-repo)
 - Aisha Kazembe [plaid](https://github.com/lethinix/cc-python2.2/blob/main/turtle/readme.md)
 - Rei [Assignment 4](https://github.com/Reigundy/CREATIVEPYTHON_GUNDY/blob/main/Creative%20Python%20Sketches/Assignement4.py)
+- Ursula -  https://github.com/swang1666/Creative_Python/blob/main/Assignment_4.py
 
 ## [Assignment 3](https://github.com/leey611/s25cc-python/tree/main/week3-scrollart#assignment)
 - Aadya Singh - [Slashblank](https://github.com/aadya-26/CC_python_repo/tree/main/assignment_3)
@@ -52,6 +53,7 @@ Welcome to the s25cc-python wiki!
 - natalie temple - [Proton Stream](https://github.com/tempn320/creative_coding_repo/blob/b8c4bcba276e5bc66d7f0c6d70a69bd7b7d85627/READMEwk3.md)
 - Aisha Kazembe - [sine wave](https://github.com/lethinix/cc-assignment3/blob/main/README.md)
 - Rei [Assignment 3](https://github.com/Reigundy/CREATIVEPYTHON_GUNDY/blob/main/Creative%20Python%20Sketches/Assignement3.py)
+- Ursula - https://github.com/swang1666/Creative_Python/blob/main/Assignment-3.py
 
 ## [Assignment 2](https://github.com/leey611/s25cc-python/tree/main/week2-py5#assignment)
 - Aadya Singh - [Squares and Circles Pattern](https://github.com/aadya-26/CC_python_repo/tree/main/Assignment_2)
