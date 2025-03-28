@@ -1,5 +1,8 @@
 Welcome to the s25cc-python wiki!
 
+## [Assignment 7](https://github.com/leey611/s25cc-python/tree/main/week9-webscraping#assignment)
+- name - [name of your work](url)
+
 ## [Assignment 6](https://github.com/leey611/s25cc-python/tree/main/week8-datavis#assignment)
 - John-Luca Mascali - [Fine Wine](https://github.com/Mascj670/Fine-Wine/tree/main)
 - David Marquez - [Pokemon Comparisons](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/READMEwk8.md)
