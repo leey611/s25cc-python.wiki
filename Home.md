@@ -1,7 +1,8 @@
 Welcome to the s25cc-python wiki!
 
 ## [Assignment 7](https://github.com/leey611/s25cc-python/tree/main/week9-webscraping#assignment)
-- name - [name of your work](url)
+- name - [name of your work](URL)
+- Aadya Singh - [Fashion Scraper][https://github.com/aadya-26/CC_python_repo/tree/main/assignment%207]
 
 ## [Assignment 6](https://github.com/leey611/s25cc-python/tree/main/week8-datavis#assignment)
 - John-Luca Mascali - [Fine Wine](https://github.com/Mascj670/Fine-Wine/tree/main)
@@ -17,6 +18,7 @@ Welcome to the s25cc-python wiki!
 
 
 ## [Assignment 5](https://github.com/leey611/s25cc-python/tree/main/week6-pygame#assignment)
+- Aadya Singh - [Space game updated](https://github.com/aadya-26/CC_python_repo/tree/main/Assignment%205)
 - John-Luca Mascali - [Basic Snake Game](https://github.com/Mascj670/Snake-Game/tree/main)
 - Jiazhen Luo - [My Flappy Bird](https://github.com/JiazhenLuo/my_Python_repo/tree/main/myPythongame)
 - Natalie Temple - [Space Game Update](https://github.com/tempn320/creative_coding_repo/blob/42189cfdbcbd19d570cab05b1559d18bd3c85afa/READMEwk5.md)
@@ -27,6 +29,7 @@ Welcome to the s25cc-python wiki!
 - David Marquez - [Expanded Space Game](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/READMEwk5.md)
 - Ziye -[Kirby](https://github.com/ZiyeAn/Creative_Coding_Python?tab=readme-ov-file#week-6)
 - Aisha Kazembe [updated space ship game](https://github.com/lethinix/cc-python2.2/blob/main/pygame/readme.md)
+
 
 ## [Assignment 4](https://github.com/leey611/s25cc-python/tree/main/week5-turtle#assignment)
 - name - [name of your work](URL)
