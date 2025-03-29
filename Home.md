@@ -2,7 +2,7 @@ Welcome to the s25cc-python wiki!
 
 ## [Assignment 7](https://github.com/leey611/s25cc-python/tree/main/week9-webscraping#assignment)
 - name - [name of your work](URL)
-- Aadya Singh - [Fashion Scraper][https://github.com/aadya-26/CC_python_repo/tree/main/assignment%207]
+- Aadya Singh - [Fashion Scraper](https://github.com/aadya-26/CC_python_repo/tree/main/assignment%207)
 
 ## [Assignment 6](https://github.com/leey611/s25cc-python/tree/main/week8-datavis#assignment)
 - John-Luca Mascali - [Fine Wine](https://github.com/Mascj670/Fine-Wine/tree/main)
