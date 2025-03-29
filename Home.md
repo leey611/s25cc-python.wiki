@@ -5,6 +5,7 @@ Welcome to the s25cc-python wiki!
 - Aadya Singh - [Fashion Scraper](https://github.com/aadya-26/CC_python_repo/tree/main/assignment%207)
 
 ## [Assignment 6](https://github.com/leey611/s25cc-python/tree/main/week8-datavis#assignment)
+- Aadya Singh - [Fashion Pie Chartz](https://github.com/aadya-26/CC_python_repo/tree/main/Assignment6)
 - John-Luca Mascali - [Fine Wine](https://github.com/Mascj670/Fine-Wine/tree/main)
 - David Marquez - [Pokemon Comparisons](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/READMEwk8.md)
 - mac sanmiguel - [spotify data vis](https://github.com/macizen/pyClassRepo/tree/main/datavis)
