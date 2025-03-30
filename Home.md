@@ -4,6 +4,7 @@ Welcome to the s25cc-python wiki!
 - name - [name of your work](URL)
 - Aadya Singh - [Fashion Scraper](https://github.com/aadya-26/CC_python_repo/tree/main/assignment%207)
 - Jiazhen Luo - [Metrograph Scraper](https://github.com/JiazhenLuo/my_Python_repo/tree/main/scrapemetroraph)
+- David Marquez - [Shovel Knight Scraper](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/READMEscrape.md)
 
 ## [Assignment 6](https://github.com/leey611/s25cc-python/tree/main/week8-datavis#assignment)
 - Aadya Singh - [Fashion Pie Chartz](https://github.com/aadya-26/CC_python_repo/tree/main/Assignment6)
