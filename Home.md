@@ -2,6 +2,7 @@ Welcome to the s25cc-python wiki!
 
 ## [Assignment 7](https://github.com/leey611/s25cc-python/tree/main/week9-webscraping#assignment)
 - name - [name of your work](URL)
+-John-Luca Mascali - [New School Archive Thesis Scrape](https://github.com/Mascj670/Thesis-Scrape/tree/main)
 - Aadya Singh - [Fashion Scraper](https://github.com/aadya-26/CC_python_repo/tree/main/assignment%207)
 - Jiazhen Luo - [Metrograph Scraper](https://github.com/JiazhenLuo/my_Python_repo/tree/main/scrapemetroraph)
 - David Marquez - [Shovel Knight Scraper](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/READMEscrape.md)
