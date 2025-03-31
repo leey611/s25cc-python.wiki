@@ -10,6 +10,8 @@ Welcome to the s25cc-python wiki!
 - natalie temple - [PPI Image Scraping](https://github.com/tempn320/creative_coding_repo/blob/0c2b7eb5dd2a82ad595ba82d8a5a626fec803c20/READMEwk9.md)
 - Aisha Kazembe [environmental data scraping](https://github.com/lethinix/cc-python2.2/blob/main/web-scraping/readme.md)
 - Avery Crower [New York Yankees data scraping](https://github.com/averycrower/assignment-7.git)
+- Carla Budar [Web Scraping](https://github.com/carbudar/Creative_Coding_Python/blob/main/README.md#week-8)
+
 
 ## [Assignment 6](https://github.com/leey611/s25cc-python/tree/main/week8-datavis#assignment)
 - Aadya Singh - [Fashion Pie Chartz](https://github.com/aadya-26/CC_python_repo/tree/main/Assignment6)
