@@ -7,6 +7,7 @@ Welcome to the s25cc-python wiki!
 - David Marquez - [Shovel Knight Scraper](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/READMEscrape.md)
 - Ziye An - [Stardew Valley Wiki Scraper](https://github.com/ZiyeAn/Creative_Coding_Python/tree/main/web_scrap)
 - mac sanmiguel - [smalls image scraping](https://github.com/macizen/pyClassRepo/tree/main/web_scraping)
+- natalie temple - [PPI Image Scraping](https://github.com/tempn320/creative_coding_repo/blob/0c2b7eb5dd2a82ad595ba82d8a5a626fec803c20/READMEwk9.md)
 
 ## [Assignment 6](https://github.com/leey611/s25cc-python/tree/main/week8-datavis#assignment)
 - Aadya Singh - [Fashion Pie Chartz](https://github.com/aadya-26/CC_python_repo/tree/main/Assignment6)
