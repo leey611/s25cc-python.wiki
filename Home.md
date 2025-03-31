@@ -11,7 +11,7 @@ Welcome to the s25cc-python wiki!
 - Aisha Kazembe [environmental data scraping](https://github.com/lethinix/cc-python2.2/blob/main/web-scraping/readme.md)
 - Avery Crower [New York Yankees data scraping](https://github.com/averycrower/assignment-7.git)
 - Carla Budar [Web Scraping](https://github.com/carbudar/Creative_Coding_Python/blob/main/README.md#week-8)
-- lauren leiker [david wojnarowicz] (https://github.com/leik818/creative-coding-repo)
+- lauren leiker [david wojnarowicz](https://github.com/leik818/creative-coding-repo)
 
 
 ## [Assignment 6](https://github.com/leey611/s25cc-python/tree/main/week8-datavis#assignment)
