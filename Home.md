@@ -1,5 +1,8 @@
 Welcome to the s25cc-python wiki!
 
+## [Assignment 8](https://github.com/leey611/s25cc-python/tree/main/week10-using-llms#assignment)
+- name - [name of your work](URL)
+
 ## [Assignment 7](https://github.com/leey611/s25cc-python/tree/main/week9-webscraping#assignment)
 - name - [name of your work](URL)
 - John-Luca Mascali - [New School Archive Thesis Scrape](https://github.com/Mascj670/Thesis-Scrape/tree/main)
