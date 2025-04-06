@@ -2,6 +2,7 @@ Welcome to the s25cc-python wiki!
 
 ## [Assignment 8](https://github.com/leey611/s25cc-python/tree/main/week10-using-llms#assignment)
 - David Marquez - [LLM Assignment](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/README_LLM.md)
+- mac sanmiguel - [musicgen](https://github.com/macizen/pyClassRepo/blob/main/use-llms/readme.md)
 
 ## [Assignment 7](https://github.com/leey611/s25cc-python/tree/main/week9-webscraping#assignment)
 - name - [name of your work](URL)
