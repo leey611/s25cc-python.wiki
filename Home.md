@@ -5,6 +5,7 @@ Welcome to the s25cc-python wiki!
 - mac sanmiguel - [musicgen](https://github.com/macizen/pyClassRepo/blob/main/use-llms/readme.md)
 - Avery Crower - [translation model](https://github.com/averycrower/assignment-8.git)
 - Jiazhen Luo - [google-t5/t5-small](https://github.com/JiazhenLuo/my_Python_repo/tree/main/LLMs)
+- natalie temple - [Running an LLM](https://github.com/tempn320/creative_coding_repo/blob/a6db500c2e3f0bb46ef1b155689e72bb65550d07/READMEwk10.md)
 
 ## [Assignment 7](https://github.com/leey611/s25cc-python/tree/main/week9-webscraping#assignment)
 - name - [name of your work](URL)
