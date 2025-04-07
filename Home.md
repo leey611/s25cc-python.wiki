@@ -4,6 +4,7 @@ Welcome to the s25cc-python wiki!
 - David Marquez - [LLM Assignment](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/README_LLM.md)
 - mac sanmiguel - [musicgen](https://github.com/macizen/pyClassRepo/blob/main/use-llms/readme.md)
 - Avery Crower - [translation model](https://github.com/averycrower/assignment-8.git)
+- Jiazhen Luo - [google-t5/t5-small](https://github.com/JiazhenLuo/my_Python_repo/tree/main/LLMs)
 
 ## [Assignment 7](https://github.com/leey611/s25cc-python/tree/main/week9-webscraping#assignment)
 - name - [name of your work](URL)
