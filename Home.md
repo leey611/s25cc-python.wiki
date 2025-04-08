@@ -21,7 +21,7 @@ Welcome to the s25cc-python wiki!
 - Avery Crower [New York Yankees data scraping](https://github.com/averycrower/assignment-7.git)
 - Carla Budar [Web Scraping](https://github.com/carbudar/Creative_Coding_Python/blob/main/README.md#week-8)
 - lauren leiker [david wojnarowicz](https://github.com/leik818/creative-coding-repo)
-
+- Rei [Assignment 6](https://github.com/Reigundy/CREATIVEPYTHON_GUNDY/blob/main/mywebscrap/Assignment7.py)
 
 ## [Assignment 6](https://github.com/leey611/s25cc-python/tree/main/week8-datavis#assignment)
 - Aadya Singh - [Fashion Pie Chartz](https://github.com/aadya-26/CC_python_repo/tree/main/Assignment6)
