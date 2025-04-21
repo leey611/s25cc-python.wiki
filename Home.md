@@ -6,6 +6,7 @@ Welcome to the s25cc-python wiki!
 - Jiazhen Luo - [My bad GUI](https://github.com/JiazhenLuo/my_Python_repo/tree/main/MyGUI)
 - Ziye - [Bad GUI](https://github.com/ZiyeAn/Creative_Coding_Python/blob/main/README.md#week-10-bad-gui)
 - Ursula Wang - [Infinite Window](https://github.com/swang1666/Creative_Python/blob/main/Assignment_9.py)
+- Natalie Temple - [Laptop User Interface](https://github.com/tempn320/creative_coding_repo/blob/24246d29a7778aa8fa7e1364840e4c7ef2782af0/READMEwk11.md)
 
 ## [Assignment 8](https://github.com/leey611/s25cc-python/tree/main/week10-using-llms#assignment)
 - David Marquez - [LLM Assignment](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/README_LLM.md)
