@@ -5,6 +5,7 @@ Welcome to the s25cc-python wiki!
 - David Marquez - [Download Free RAM](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/README_ram.md)
 - Jiazhen Luo - [My bad GUI](https://github.com/JiazhenLuo/my_Python_repo/tree/main/MyGUI)
 - Ziye - [Bad GUI](https://github.com/ZiyeAn/Creative_Coding_Python/blob/main/README.md#week-10-bad-gui)
+- Ursula Wang [Infinite Window]https://github.com/swang1666/Creative_Python/blob/main/Assignment_9.py
 
 ## [Assignment 8](https://github.com/leey611/s25cc-python/tree/main/week10-using-llms#assignment)
 - David Marquez - [LLM Assignment](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/README_LLM.md)
@@ -28,6 +29,7 @@ Welcome to the s25cc-python wiki!
 - Carla Budar [Web Scraping](https://github.com/carbudar/Creative_Coding_Python/blob/main/README.md#week-8)
 - lauren leiker [david wojnarowicz](https://github.com/leik818/creative-coding-repo)
 - Rei [Assignment 6](https://github.com/Reigundy/CREATIVEPYTHON_GUNDY/blob/main/mywebscrap/Assignment7.py)
+- Ursula Wang [Art Deco Illustration and Graphic Design]https://github.com/swang1666/Creative_Python/blob/main/Assignment_7.py
 
 ## [Assignment 6](https://github.com/leey611/s25cc-python/tree/main/week8-datavis#assignment)
 - Aadya Singh - [Fashion Pie Chartz](https://github.com/aadya-26/CC_python_repo/tree/main/Assignment6)
