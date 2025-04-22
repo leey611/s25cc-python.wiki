@@ -10,6 +10,7 @@ Welcome to the s25cc-python wiki!
 - Natalie Temple - [Laptop User Interface](https://github.com/tempn320/creative_coding_repo/blob/24246d29a7778aa8fa7e1364840e4c7ef2782af0/READMEwk11.md)
 - Carla Budar - [Bad Phone Dial UI](https://github.com/carbudar/Creative_Coding_Python/blob/main/README.md#week-10)
 - lauren leiker - [bad calculator](https://github.com/leik818/creative-coding-repo)
+- mac sanmiguel - [bad dice roller](https://github.com/macizen/pyClassRepo/blob/main/gui-tkinter/readme.md)
 
 ## [Assignment 8](https://github.com/leey611/s25cc-python/tree/main/week10-using-llms#assignment)
 - David Marquez - [LLM Assignment](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/README_LLM.md)
