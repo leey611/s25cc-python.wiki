@@ -13,6 +13,7 @@ Welcome to the s25cc-python wiki!
 - mac sanmiguel - [bad dice roller](https://github.com/macizen/pyClassRepo/blob/main/gui-tkinter/readme.md)
 
 ## [Assignment 8](https://github.com/leey611/s25cc-python/tree/main/week10-using-llms#assignment)
+- John-Luca Mascali - [Thesis](https://github.com/Mascj670/Assignment-8/tree/main)
 - David Marquez - [LLM Assignment](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/README_LLM.md)
 - mac sanmiguel - [musicgen](https://github.com/macizen/pyClassRepo/blob/main/use-llms/readme.md)
 - Avery Crower - [translation model](https://github.com/averycrower/assignment-8.git)
