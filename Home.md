@@ -1,5 +1,8 @@
 Welcome to the s25cc-python wiki!
 
+## Final
+- name - [name of your work](URL)
+
 ## [Assignment 9](https://github.com/leey611/s25cc-python/tree/main/week12-gui-tkinter#assignment)
 - Aadya Singh - [Simple Button GUI](https://github.com/aadya-26/CC_python_repo/tree/main/Assignment%209)
 - Avery Crower - [Agree to Submit, Bad UI](https://github.com/averycrower/assignment-9.git)
