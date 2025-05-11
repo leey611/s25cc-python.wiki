@@ -2,6 +2,7 @@ Welcome to the s25cc-python wiki!
 
 ## Final
 - Avery Crower - [Digital Privacy Risk Scanner](https://github.com/averycrower/Digital-Privacy-Risk-Scanner---Final-Project.git)
+- David Marquez - [Budgeting Visualization](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/README_final.md)
 
 ## [Assignment 9](https://github.com/leey611/s25cc-python/tree/main/week12-gui-tkinter#assignment)
 - Aadya Singh - [Simple Button GUI](https://github.com/aadya-26/CC_python_repo/tree/main/Assignment%209)
