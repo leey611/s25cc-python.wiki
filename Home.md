@@ -6,6 +6,7 @@ Welcome to the s25cc-python wiki!
 - Natalie Temple - [Women's Incarceration Data Vis](https://github.com/tempn320/creative_coding_repo/blob/bf22099dc70a720e69d03fee50e89e810144846c/READMEfinal.md)
 - mac sanmiguel - [live code final project](https://github.com/macizen/pyClassRepo/tree/main/final_project)
 - Jiazhen Luo - [EmojiWebcam](https://github.com/JiazhenLuo/my_Python_repo/tree/main/EmojiWebcam)
+- Aisha Kazembe - [3D Wind Turbine Vis](https://github.com/lethinix/cc-python2.2/blob/main/final-project/readme-final.md)
 
 ## [Assignment 9](https://github.com/leey611/s25cc-python/tree/main/week12-gui-tkinter#assignment)
 - Aadya Singh - [Simple Button GUI](https://github.com/aadya-26/CC_python_repo/tree/main/Assignment%209)
