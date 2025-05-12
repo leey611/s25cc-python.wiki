@@ -10,6 +10,7 @@ Welcome to the s25cc-python wiki!
 - Aisha Kazembe - [3D Wind Turbine Vis](https://github.com/lethinix/cc-python2.2/blob/main/final-project/readme-final.md)
 - lauren leiker - [Loss of Affordable Housing](https://github.com/leik818/creative-coding-repo/blob/main/final%20(fcny)/README.md) 
 - Aadya Singh - [Textile Print Dev](https://github.com/aadya-26/CC_python_repo/tree/main/Final%20Project)
+- Ziye -[Stardew Planner](https://github.com/ZiyeAn/Creative_Coding_Python/blob/main/stardew_calender/readme.md)
 
 ## [Assignment 9](https://github.com/leey611/s25cc-python/tree/main/week12-gui-tkinter#assignment)
 - Aadya Singh - [Simple Button GUI](https://github.com/aadya-26/CC_python_repo/tree/main/Assignment%209)
