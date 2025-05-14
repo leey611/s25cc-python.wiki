@@ -12,7 +12,7 @@ Welcome to the s25cc-python wiki!
 - Aadya Singh - [Textile Print Dev](https://github.com/aadya-26/CC_python_repo/tree/main/Final%20Project)
 - Ziye -[Stardew Planner](https://github.com/ZiyeAn/Creative_Coding_Python/blob/main/stardew_calender/readme.md)
 - Rei -[Who Said That?](https://github.com/Reigundy/CREATIVEPYTHON_GUNDY/blob/main/Final%20Code%20Project%20(Creative%20Python)%20copy/readme)
-- Carla Budar -[Mirror Selfie](https://github.com/carbudar/Creative_Coding_Python/blob/main/IMG_4195.jpeg#finals)
+- Carla Budar -[Mirror Selfie](https://github.com/carbudar/Creative_Coding_Python#finals)
 
 
 ## [Assignment 9](https://github.com/leey611/s25cc-python/tree/main/week12-gui-tkinter#assignment)
