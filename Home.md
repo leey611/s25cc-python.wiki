@@ -1,6 +1,7 @@
 Welcome to the s25cc-python wiki!
 
 ## Final
+- John-Luca Mascali - [Thesis Search](https://parsons.edu/dt-2025/thesissearch-app/)
 - Dev Srivastava - [Therapy Beagle](https://github.com/DevSrivastava03/Therapy-Beagle)
 - Avery Crower - [Digital Privacy Risk Scanner](https://github.com/averycrower/Digital-Privacy-Risk-Scanner---Final-Project.git)
 - David Marquez - [Budgeting Visualization](https://github.com/marquezd-new/CC-Assignment-Repo/blob/main/README_final.md)
