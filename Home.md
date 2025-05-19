@@ -15,7 +15,7 @@ Welcome to the s25cc-python wiki!
 - Rei -[Who Said That?](https://github.com/Reigundy/CREATIVEPYTHON_GUNDY/blob/main/Final%20Code%20Project%20(Creative%20Python)%20copy/readme)
 - Carla Budar -[Mirror Selfie](https://github.com/carbudar/Creative_Coding_Python#finals)
 - Ursula Shuixin Wang [Al-driven Narratives Beyond Western Perspectives - python part](https://github.com/swang1666/Creative_Python/blob/main/Assignments/Assignment_10.py)
-[Al-driven Narratives Beyond Western Perspectives - package]()
+- Ursula Shuixin Wang [Al-driven Narratives Beyond Western Perspectives - package]()
 - Ursula Shuixin Wang [portfolio](https://github.com/swang1666/Creative_Python/blob/main/templates/index.html)
 
 
@@ -41,6 +41,7 @@ Welcome to the s25cc-python wiki!
 - natalie temple - [Running an LLM](https://github.com/tempn320/creative_coding_repo/blob/a6db500c2e3f0bb46ef1b155689e72bb65550d07/READMEwk10.md)
 - Aisha Kazembe - [LLM](https://github.com/lethinix/cc-python2.2/blob/main/ML/readme.md)
 - Aadya Singh - [LLM HW](https://github.com/aadya-26/CC_python_repo/tree/main/Assignment08)
+- Ursula Shuixin Wang [LLM training process](https://github.com/swang1666/Creative_Python/blob/main/templates/Assignment_8.html)
 
 ## [Assignment 7](https://github.com/leey611/s25cc-python/tree/main/week9-webscraping#assignment)
 - name - [name of your work](URL)
