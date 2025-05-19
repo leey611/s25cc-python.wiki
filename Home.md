@@ -14,7 +14,8 @@ Welcome to the s25cc-python wiki!
 - Ziye -[Stardew Planner](https://github.com/ZiyeAn/Creative_Coding_Python/blob/main/stardew_calender/readme.md)
 - Rei -[Who Said That?](https://github.com/Reigundy/CREATIVEPYTHON_GUNDY/blob/main/Final%20Code%20Project%20(Creative%20Python)%20copy/readme)
 - Carla Budar -[Mirror Selfie](https://github.com/carbudar/Creative_Coding_Python#finals)
-- Ursula Shuixin Wang [Al-driven Narratives Beyond Western Perspectives - python part](https://github.com/swang1666/Creative_Python/blob/main/Assignments/Assignment_10.py)[Al-driven Narratives Beyond Western Perspectives - package]()
+- Ursula Shuixin Wang [Al-driven Narratives Beyond Western Perspectives - python part](https://github.com/swang1666/Creative_Python/blob/main/Assignments/Assignment_10.py)
+[Al-driven Narratives Beyond Western Perspectives - package]()
 - Ursula Shuixin Wang [portfolio](https://github.com/swang1666/Creative_Python/blob/main/templates/index.html)
 
 
