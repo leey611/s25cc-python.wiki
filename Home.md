@@ -1,4 +1,4 @@
-Welcome to the s25cc-python wiki!
+thank you for your contribution.
 
 ## Final
 - John-Luca Mascali - [Thesis Search](https://parsons.edu/dt-2025/thesissearch-app/)
